@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 83539,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "e21efbc5abe23545b3f19f8dc446d5b0a4553415202253d46a5eb7259ad65b50",
+      "sha256": "e21efbc5abe23545b3f19f8dc446d5b0a4553415202253d46a5eb7259ad65b50"
+    },
+    "source": {
+      "bytes": 7974,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "0e50ca933bfe368edf88a244af69f2bc0716d37ff5b7b1771dab338cabffa1c1",
+      "sha256": "0e50ca933bfe368edf88a244af69f2bc0716d37ff5b7b1771dab338cabffa1c1"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Problem 2.11 of Karpenkov and Schulze (arXiv:2612.13977v1, §2, p. 8) by factoring the Ceva coefficient of every real framed cycle satisfying the nonzero bracket conditions of Definition 2.4 into ordinary cross-ratios. A reflection absorbs the sign in Fomin and Pylyavskyy's mixed cross-ratio at each vertex. We characterize the possible sets of unit factors. For N vertices in affine general position in dimension n and generic frames, the minimum number of factors retained with one common auxiliary hyperplane is max{N − n, gcd(N, 2)}. A second construction covers reduced cycles with coinciding endpoints.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "b5952303cdc6f5840895b98a111764c9cb90be3f",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/b5952303cdc6f5840895b98a111764c9cb90be3f/D5/S3/Geometry/Projective/CevaCrossRatio.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 83539,
+      "sha256": "e21efbc5abe23545b3f19f8dc446d5b0a4553415202253d46a5eb7259ad65b50",
+      "url": "/api/v1/collected-papers/karpenkov-schulze-2026-ceva-cross-ratios/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-31T23:43:30.928891501Z",
+    "record": "karpenkov-schulze-2026-ceva-cross-ratios",
+    "repository_name": "10.5281-zenodo.25853847-cross-ratios-for-the-ceva-coefficient-an-answer-to-karpenkov-and-schulze",
+    "source": {
+      "bytes": 7974,
+      "sha256": "0e50ca933bfe368edf88a244af69f2bc0716d37ff5b7b1771dab338cabffa1c1",
+      "url": "/api/v1/collected-papers/karpenkov-schulze-2026-ceva-cross-ratios/files/source?version=1"
+    },
+    "title": "Cross-ratios for the Ceva coefficient: an answer to Karpenkov and Schulze",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-31T23:43:30.928891501Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "karpenkov-schulze-2026-ceva-cross-ratios"
+  }
+}

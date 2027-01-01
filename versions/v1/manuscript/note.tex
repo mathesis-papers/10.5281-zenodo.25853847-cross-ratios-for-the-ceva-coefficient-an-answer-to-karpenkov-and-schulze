@@ -1,0 +1,387 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Cross-ratios for the Ceva coefficient: an answer to Karpenkov and Schulze},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Framed cycles and projective pencils; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Cross-ratios for the Ceva coefficient:\\ an answer to Karpenkov and Schulze}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{28 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We answer Problem 2.11 of Karpenkov and Schulze (arXiv:2612.13977v1, \S2, p.~8) by factoring the Ceva coefficient of every real framed cycle satisfying the nonzero bracket conditions of Definition~2.4 into ordinary cross-ratios. A reflection absorbs the sign in Fomin and Pylyavskyy's mixed cross-ratio at each vertex. We characterize the possible sets of unit factors. For $N$ vertices in affine general position in dimension $n$ and generic frames, the minimum number of factors retained with one common auxiliary hyperplane is $\max\{N-n,\gcd(N,2)\}$. A second construction covers reduced cycles with coinciding endpoints.
+\end{abstract}
+
+\section{The framed cycle}
+
+Karpenkov and Schulze pose Problem~2.11 in \cite[p.~8]{KS}.
+\begin{quote}
+Can the Ceva coefficient be written as a product of cross-ratios in a natural way?
+\end{quote}
+The answer is yes on the full domain of Definition~2.4. We use a pencil
+at each vertex and a common auxiliary hyperplane. Varying this hyperplane
+can change which factors disappear.
+
+Karpenkov and Schulze \cite[p.~8, Remark~2.10]{KS} express the coefficient
+as a product of directed ratios when each line through two neighbours meets
+the intervening frame hyperplane in a unique finite point. Such ratios
+occur in Karpenkov and M\"uller's multiplicative form for linearly generic
+frameworks of valence at most $d+1$ in $\mathbb R^d$
+\cite[p.~12, (5) and Theorem~11]{KM}. For a planar trivalent quadrilateral,
+their regrouping before \cite[p.~10, (4)]{KM} writes the product as a
+quotient of two diagonal cross-ratios wherever defined. We project the
+neighbours separately, so parallelism and coincident neighbours cause
+no difficulty.
+
+We use \cite[p.~6, Definitions~2.1, 2.3 and 2.4, Remark~2.2]{KS}.
+An oriented framed cycle in $\mathbb R^n$, $n\ge2$, has $N\ge3$ vertices
+$p_i$ in cyclic order and $n-1$ frame points $q_{i,k}$ at each $p_i$.
+Indices are taken modulo $N$. Write $P_i=(p_i,1)$ and let $Q_i$ denote the
+tuple of columns $(q_{i,k},1)$ in order. Brackets are determinants of the
+displayed columns, with tuples expanded. Assume
+\[
+ [P_i\,P_{i+1}\,Q_i]\ne0,\qquad [P_i\,P_{i+1}\,Q_{i+1}]\ne0
+ \qquad\text{for every }i.
+\]
+The Ceva coefficient is
+\begin{equation}\label{ceva}
+ M=\prod_{i=1}^N\frac{[P_i\,P_{i+1}\,Q_{i+1}]}{[P_i\,P_{i+1}\,Q_i]} .
+\end{equation}
+Karpenkov and Schulze prove projective invariance in
+\cite[p.~8, Corollary~2.8]{KS}. Shifting the numerators pairs brackets
+with the same frame, as in their stress recurrence \cite[p.~7, (3)]{KS}.
+
+For vectors $A,B$ and forms $f,h$ with all four evaluations nonzero,
+the mixed cross-ratio $f(A)h(B)/(f(B)h(A))$ of Fomin and Pylyavskyy
+\cite[p.~6, (2.2)--(2.3)]{FP} is an ordinary cross-ratio whenever it
+differs from one. That page traces the planar and spatial cases to
+earlier work. See also their polygon formula and triangle example
+\cite[p.~25, (4.1) and p.~74, Remark~10.6]{FP}.
+
+\newpage
+\section{A pencil at each vertex}
+For nonzero column vectors $a,b,c,d$ in $\mathbb R^2$, put
+$\Delta(a,b)=\det(a,b)$. We use the order of \cite[p.~19, Definition~6.2]{FPZ}
+over $\mathbb R$,
+\[
+ (a,b;c,d)=\frac{\Delta(a,c)\Delta(b,d)}{\Delta(b,c)\Delta(a,d)} .
+\]
+Rescaling any column cancels, as does the determinant of a common change of
+coordinates. We call this a cross-ratio for four distinct points and use
+the quotient also when $c=d$ is distinct from $a,b$, in which case it is $1$.
+
+\begin{theorem}\label{main}
+Let $P_i=(p_i,1)$ be the cyclic lifts of $N\ge3$ points in $\mathbb R^n$,
+$n\ge2$, and $Q_i$ the lifts of $n-1$ frame points at $p_i$.
+Put $F_i(X)=[X\,P_i\,Q_i]$ and assume $F_i(P_{i\pm1})\ne0$.
+Choose any linear form $h$ on $\mathbb R^{n+1}$ with $h(P_i)\ne0$ for all $i$.
+On the projective line of the map $X\mapsto(h(X),F_i(X))$ put
+\[
+ O=[1:0],\quad I=[0:1],\quad
+ R_i=[h(P_{i-1}):-F_i(P_{i-1})],\quad S_i=[h(P_{i+1}):F_i(P_{i+1})].
+\]
+Each map has rank two. The Ceva coefficient satisfies
+\[
+ \prod_{i=1}^N\frac{[P_i\,P_{i+1}\,Q_{i+1}]}{[P_i\,P_{i+1}\,Q_i]}
+ =\prod_{i:\,R_i\ne S_i}(O,I;R_i,S_i)
+\]
+with four distinct points in each factor and empty product $1$.
+A simultaneous invertible linear change $A$ of all lifts, with $h$ replaced
+by $h\circ A^{-1}$, preserves each factor and the set of indices.
+\end{theorem}
+
+\begin{proof}
+The images of $P_i$ and $P_{i+1}$ are independent since $F_i(P_i)=0$.
+Thus the quotient by $\ker h\cap\ker F_i$ has dimension two.
+Its projective points represent the pencil of hyperplanes through this
+common kernel, with $O$ representing the frame hyperplane and $I$ the
+chosen hyperplane $\ker h$. The involution $[u:v]\mapsto[u:-v]$ fixes
+both and sends the projected predecessor to $R_i$. In the coordinate
+$v/u$ it reverses the sign, accounting for the order of the first two
+columns below.
+
+Both coordinates of $R_i,S_i$ are nonzero. The only possible collision is
+$R_i=S_i$. The determinant quotient gives
+\begin{align}
+ (O,I;R_i,S_i)
+ &= -\frac{F_i(P_{i-1})}{F_i(P_{i+1})}
+                  \frac{h(P_{i+1})}{h(P_{i-1})}\notag\\
+ &= \frac{[P_{i-1}\,P_i\,Q_i]}{[P_i\,P_{i+1}\,Q_i]}
+                  \frac{h(P_{i+1})}{h(P_{i-1})} .\label{local}
+\end{align}
+This is the negative mixed cross-ratio of the two neighbours with $F_i,h$. It equals
+$1$ precisely at a collision. Multiplication cancels the $h$-values by
+cyclic permutation and reindexing the numerator gives \eqref{ceva}.
+After transport, $h$ takes the same values and each $F_i$ on transformed
+columns acquires the common multiplier $\det A$. This leaves \eqref{local}
+and hence the omitted indices unchanged.
+\end{proof}
+
+\paragraph{The affine ratio.}
+Take $h$ to be the last coordinate. When the neighbours are distinct and
+their line meets the frame hyperplane in a unique finite point $r_i$,
+write $r_i=(1-t)p_{i-1}+tp_{i+1}$. Applying $F_i$ to its lift gives
+\[
+ 0=(1-t)F_i(P_{i-1})+tF_i(P_{i+1}),\qquad
+ \frac{t}{1-t}=-\frac{F_i(P_{i-1})}{F_i(P_{i+1})}.
+\]
+Neither endpoint lies on the hyperplane. Thus \eqref{local} recovers the
+directed ratio of \cite[p.~8, Remark~2.10]{KS}. If the line is parallel
+to the hyperplane, the two evaluations agree and the factor is $-1$.
+The same value holds when the neighbours coincide.
+
+\newpage
+\section{Which factors can disappear?}
+
+The last coordinate is always an admissible choice of $h$. Changing it
+can change the number of factors. A span test describes all possibilities.
+
+\begin{proposition}\label{span}
+For a cyclic list of $N\ge3$ lifts $P_i=(p_i,1)$ in $\mathbb R^{n+1}$
+and linear forms $F_i$ nonzero on both neighbouring lifts, put
+\[
+ V_i=F_i(P_{i-1})P_{i+1}+F_i(P_{i+1})P_{i-1}.
+\]
+For a subset $J$ of the indices let $W=\operatorname{span}\{V_j:j\in J\}$.
+There is a linear form $h$ nonzero on every $P_i$ for which
+$-F_i(P_{i-1})h(P_{i+1})/(F_i(P_{i+1})h(P_{i-1}))=1$
+exactly on $J$ if and only if $W$ contains no $P_i$ and no $V_k$ with
+$k\notin J$. In particular $J=\varnothing$ is always possible.
+\end{proposition}
+
+\begin{proof}
+Clearing denominators gives $h(V_i)=0$ as the unit condition.
+Hence $h$ must vanish on $W$ and avoid the stated vectors.
+Conversely, if their images modulo $W$ are nonzero, each excludes a proper
+hyperplane in the dual of the quotient. Finitely many such hyperplanes
+cannot cover a real vector space, since the product of their defining
+linear polynomials is nonzero and cannot vanish everywhere over an infinite
+field. Pull back any functional outside their union. Finally $V_i\ne0$
+for independent neighbours. Dependent lifts with last coordinate one are
+equal, giving $V_i=2F_i(P_{i-1})P_{i-1}\ne0$. Thus $W=0$ works for the
+empty set.
+\end{proof}
+
+\paragraph{A triangle.}
+Take $(0,0),(1,0),(0,1)$ in that order with common frame point $(1,1)$.
+The common frame cancels in \eqref{ceva}. The three forms $F_i$ on $(x,y,1)$
+are $y-x$, $1-x$ and $y-1$, respectively.
+For $a,b,c$ the nonzero values of $h$ on the three vertex lifts,
+\eqref{local} gives $b/c,-c/a,-a/b$.
+The choices $(1,2,3)$, $(1,1,1)$ and $(1,-1,-1)$ leave three, two and
+zero factors respectively. Any two unit factors force the third.
+
+\paragraph{Other choices of frame.}
+Moving a frame point along its line through $p_i$, while keeping it distinct
+from $p_i$, preserves $M$ \cite[p.~12, Remark~3.6]{KS}. More generally,
+any replacement spanning the same hyperplane with $p_i$ multiplies $F_i$
+by a nonzero scalar, so even the individual factors in \eqref{local} stay fixed.
+
+\paragraph{Balanced products.}
+The expression $(-1)^NM$ is a product of evaluations
+$F_i(P_{i-1})/F_i(P_{i+1})$ of degree zero in each form and each point.
+For the vector matroid on all vertex and frame lifts, each frame together with its vertex
+spans a hyperplane. Forms for the same hyperplane differ by scalars,
+which cancel. Thus the general generation result discussed by Baker,
+Jin and Lorscheid \cite[pp.~4, 24, Remark~2.13]{BJL} in connection with
+Wenzel \cite{W} also gives a product of cross-ratios up to sign.
+The reflection in Theorem~\ref{main} assigns that sign locally.
+
+\newpage
+\section{A sharp bound for a common hyperplane}
+
+Draw an edge from the predecessor to the successor of each vertex.
+On the index set these edges form
+one cycle for odd length and two for even length. Even in high dimension
+each cycle will generically force us to retain at least one factor.
+
+\begin{theorem}\label{sharp}
+Fix $N\ge3$ points $p_i\in\mathbb R^n$, $n\ge2$, indexed cyclically,
+and write $P_i=(p_i,1)$. Suppose every subset of at most $n+1$ indexed
+lifts is linearly independent.
+At each $i$ choose $n-1$ affine frame points with lifts $Q_i$ and set
+$F_i(X)=\det(X,P_i,Q_i)$. For all frame choices outside a proper algebraic
+subset of the space of frame coordinates, $F_i(P_{i\pm1})\ne0$ and the
+following holds.
+
+Draw a directed edge $e_i$ from $i-1$ to $i+1$ for each $i$.
+A set $J$ occurs as the exact set of indices at which
+\[
+ -\frac{F_i(P_{i-1})h(P_{i+1})}{F_i(P_{i+1})h(P_{i-1})}=1
+\]
+for a single linear form $h$ nonzero on every $P_i$ if and only if
+$|J|\le n$ and $\{e_i:i\in J\}$ contains no directed cycle.
+Thus the minimum number of nonunit factors in this construction is
+\[\max\{N-n,\gcd(N,2)\}.\]
+\end{theorem}
+
+\begin{proof}
+Write $V_i=F_i(P_{i-1})P_{i+1}+F_i(P_{i+1})P_{i-1}$ as before.
+For either endpoint of $e_i$, we can specialize the frame so that $V_i$
+is a nonzero multiple of that endpoint's lift. Indeed, choose an affine
+hyperplane through $p_i$ and the chosen endpoint but missing the other,
+possible by independence of the three lifts. Complete $p_i$ to an affine
+basis of this hyperplane with the frame points. The evaluation at the
+chosen endpoint vanishes and the other one is nonzero. We use these
+specializations only to show that certain minors are nonzero polynomials.
+
+First, every subfamily of at most $n+1$ vectors $V_i$ is generically independent.
+Specialize each to its head as above. The heads are distinct because the
+edges describe the permutation $k\mapsto k+2$ modulo $N$, so the selected
+lifts are independent. Second, for each acyclic set of at most $n$ edges
+and each vertex $k$, the corresponding vectors together with $P_k$ are
+generically independent. The edges form disjoint paths. Root each path
+at $k$ if it contains $k$, and at any vertex otherwise. Assign every edge
+to its endpoint farther from the root. The assigned vertices are distinct
+and avoid $k$, so specializing to them proves the second assertion.
+
+Choose one nonzero minor for each of these finitely many tests. Their
+product with all the neighbour evaluations is a nonzero polynomial, since
+each evaluation can also be made nonzero. Work off its zero set.
+If $|J|>n$, the selected vectors span the ambient space. If $|J|\le n$
+and $J$ contains a cycle of length $s$, its $s$ independent vectors lie
+in the span of its $s$ vertex lifts, hence span those lifts. Both cases
+violate Proposition~\ref{span}. In every remaining case the second test
+excludes all lifts from the span, and the first test excludes each
+unselected vector by adjoining it to the selected ones. This proves the
+criterion.
+
+The permutation has $g=\gcd(N,2)$ cycles, including two cycles of length
+two when $N=4$. Deleting one edge from each leaves $N-g$ edges and no
+cycle. Taking any $\min\{n,N-g\}$ of these attains the maximum number
+of omissions. Subtracting from $N$ gives the stated minimum.
+\end{proof}
+
+\newpage
+\section{Reduced cycles and turns}
+
+When a cycle turns at an added vertex, the two copies of an original
+vertex can occupy the same point \cite[p.~12, Remarks~3.7 and~3.9]{KS}.
+The intervening collinear chain still determines a line. We use that line in place of its endpoints.
+Taking $L_j$ through $p_j,p_{j+1}$ with basis $P_j,P_{j+1}$ makes
+the left side of \eqref{reduced} equal to \eqref{ceva}.
+
+\begin{corollary}\label{lines}
+Let $L_1,\ldots,L_r$ be a cyclic list of projective lines in
+$\mathbb{RP}^n$, $n\ge2$, $r\ge1$. Choose a basis $X_j,Y_j$ for the
+two-dimensional subspace representing $L_j$. For any tuple $T$ of $n-1$
+columns in $\mathbb R^{n+1}$ put $D_j(T)=\det(X_j,Y_j,T)$.
+Suppose tuples $Q_j$ satisfy $D_{j-1}(Q_j)D_j(Q_j)\ne0$ for every $j$.
+There exists a single tuple $T$ with all $D_j(T)\ne0$ such that, writing
+\[
+ U_j=[D_{j-1}(T):D_{j-1}(Q_j)],\qquad
+ V_j=[D_j(T):D_j(Q_j)],\qquad O=[1:0],\quad I=[0:1],
+\]
+one has the following extension of the reduced-cycle formula in
+\cite[p.~12, Definition~3.8]{KS} to arbitrary cyclic lists of projective lines
+\begin{equation}\label{reduced}
+ \prod_{j=1}^r\frac{D_j(Q_{j+1})}{D_j(Q_j)}
+ =\prod_{j:\,L_{j-1}\ne L_j}(O,I;U_j,V_j).
+\end{equation}
+Each retained quadruple consists of four distinct points. For a reduced
+cycle, take $L_j$ to be the projective closure of the line $\ell_j$ containing
+the chain from regular vertex $j$ to the next, use the lifts of two
+distinct points $\xi_j,\eta_j$ on it as a basis, and take $Q_j$ to be
+the lifts of the frame $q'_j$ at the $j$th regular vertex. The left side
+then equals the Ceva coefficient $M(C')$ of the reduced cycle $C'$.
+\end{corollary}
+
+\begin{proof}
+A change of line basis scales both entries of the corresponding projective
+point equally. For any $T$ with nonzero determinants, the quotient at $j$ is
+\[
+ \frac{D_{j-1}(Q_j)D_j(T)}{D_j(Q_j)D_{j-1}(T)} .
+\]
+This is the mixed cross-ratio \cite[p.~6, (2.2)]{FP} on the two
+line bivectors $X_k\wedge Y_k$ for $k=j-1,j$, with forms given by
+completing the determinant with $Q_j$ and $T$. The $T$ terms cancel
+cyclically. Equal lines force the quotient to be one. For $n\ge3$ this
+pairing is also the restriction to real data of \cite[p.~78, Definition~11.2, (11.1)]{FP}
+in projective dimensions $1$ and $n-2$.
+
+For distinct lines choose a vector on the first outside the second.
+Complete it together with a basis of the second to a basis of
+$\mathbb R^{n+1}$. Taking the vector and the $n-2$ added columns as
+$T$ gives $D_{j-1}(T)=0$ and $D_j(T)\ne0$. Thus
+$D_{j-1}(Q_j)D_j(T)-D_j(Q_j)D_{j-1}(T)$ is a nonzero polynomial.
+The product of all such polynomials and all $D_j(T)$ is nonzero, so
+some real $T$ avoids every zero. This excludes exactly the remaining
+collisions. For a reduced cycle the determinants are precisely the
+brackets of \cite[p.~12, Definition~3.8 and Remark~3.9]{KS}, since the
+lifts of distinct points on the line give a basis. At either regular
+end we may use that vertex and its immediate neighbour on the chain
+as the two points. The required nonvanishing then follows from
+\cite[p.~9, Definition~3.1]{KS}, even at a turn.
+\end{proof}
+
+\paragraph{Two lines.}
+For $r=2$, the left side of \eqref{reduced} is already a single mixed
+cross-ratio of the two lines with forms given by $Q_2,Q_1$.
+In the plane, if the distinct lines meet at $p$ and the two frame
+points determine distinct lines through $p$, it is an ordinary
+cross-ratio in that pencil. Indeed, take the lift of $p$ first in
+both bases. The determinants become two-by-two determinants modulo
+that lift. This recovers the turning example of
+\cite[p.~25, Remark~6.4]{KS}.
+
+\newpage
+\section{Scope of the formulas}
+For the reduced cycles of Karpenkov and Schulze, \eqref{reduced} replaces
+the geometric coefficient in their stress condition
+\cite[p.~12, Proposition~3.10]{KS}. The transmission ratios at the
+collinear vertices remain separate. Choosing a phantom and cycles to
+simplify elimination \cite[p.~27, Problem~7.1]{KS} is a different question.
+
+\paragraph{Formal scope.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/b5952303cdc6f5840895b98a111764c9cb90be3f/D5/S3/Geometry/Projective/CevaCrossRatio.lean}{\texttt{CevaCrossRatio.lean}},
+the declaration
+\begin{center}
+\texttt{CevaCrossRatio.affine\_ceva\_eq\_prod\_crossRatios}
+\end{center}
+proves Theorem~\ref{main} for real affine lifts, including rank, distinctness,
+unit factors, independence of the product from $h$ and transport.
+The affine interpretation, Proposition~\ref{span}, the triangle example,
+frame changes, Theorem~\ref{sharp} and Corollary~\ref{lines} with its
+two-line case have written proofs.
+
+This result was found with trureturing, the authors' AI orchestration system; its Codex agents wrote the proof and the Lean formalization, and the note is deposited only after an independent review passes it.
+
+\begin{thebibliography}{9}
+\bibitem{BJL} Matthew Baker, Tong Jin and Oliver Lorscheid,
+\emph{A modern perspective on Tutte's homotopy theorem},
+\href{https://arxiv.org/abs/2601.02582v3}{arXiv:2601.02582v3} (2026).
+\bibitem{FPZ} Xander Faber, Keith Pardue and David Zelinsky,
+\emph{Cross-Ratios of Scheme-Valued Points},
+\href{https://arxiv.org/abs/2012.03073v1}{arXiv:2012.03073v1} (2020).
+\bibitem{FP} Sergey Fomin and Pavlo Pylyavskyy, \emph{Incidences and tilings},
+\href{https://arxiv.org/abs/2305.07728v2}{arXiv:2305.07728v2} (2023).
+\bibitem{KM} Oleg Karpenkov and Christian M\"uller,
+\emph{Geometric criteria for realizability of tensegrities in higher dimensions},
+\href{https://arxiv.org/abs/1907.02830v2}{arXiv:1907.02830v2} (2021).
+\bibitem{KS} Oleg Karpenkov and Bernd Schulze,
+\emph{Phantoms of frameworks and their stressability},
+\href{https://arxiv.org/abs/2612.13977v1}{arXiv:2612.13977v1} (2026).
+\bibitem{W} Walter Wenzel, \emph{Projective equivalence of matroids with coefficients},
+\href{https://doi.org/10.1016/0097-3165(91)90003-Y}{J. Combin. Theory Ser. A \textbf{57} (1991), 15--45}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+
