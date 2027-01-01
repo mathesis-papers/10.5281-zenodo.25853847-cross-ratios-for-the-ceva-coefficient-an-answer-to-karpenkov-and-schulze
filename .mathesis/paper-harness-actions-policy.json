@@ -1,0 +1,39 @@
+{
+  "app_actor": 5732095,
+  "bootstrap_sha256": "137bbebb0e93a9910ac0b4707561f21e5b7cfcff55be162b54f549da2df3d74e",
+  "harness_revision": "766fcbd2202f6e90c293e60238fffcee10d1747e",
+  "policy": {
+    "conditions": {
+      "workflow_path": {
+        "exclude": [],
+        "include": [
+          ".github/workflows/paper-proof.yml",
+          ".github/workflows/paper-publish.yml"
+        ]
+      }
+    },
+    "enforcement": "active",
+    "name": "Mathesis native paper workflow events",
+    "rules": [
+      {
+        "parameters": {
+          "allowed_events": [
+            "pull_request_target",
+            "push",
+            "workflow_dispatch",
+            "workflow_run"
+          ]
+        },
+        "type": "restrict_action_events"
+      }
+    ]
+  },
+  "provider_repository_id": 1520151657,
+  "repository": "mathesis-papers/10.5281-zenodo.25853847-cross-ratios-for-the-ceva-coefficient-an-answer-to-karpenkov-and-schulze",
+  "schema": "mathesis.paper-harness-actions-policy.v1",
+  "state": "create_attempted",
+  "workflow_sha256": {
+    ".github/workflows/paper-proof.yml": "e646e419ac66be8a465bd549d9106f900b0986e5559f01e4dd3c1bcbb82ab519",
+    ".github/workflows/paper-publish.yml": "a9ed3cb8e578febc523ccded0034eed6aa4fe6aca9251c2c6480e07e29a4cc76"
+  }
+}
