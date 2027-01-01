@@ -5,13 +5,15 @@
 We answer Problem 2.11 of Karpenkov and Schulze (arXiv:2612.13977v1, §2, p. 8) by factoring the Ceva coefficient of every real framed cycle satisfying the nonzero bracket conditions of Definition 2.4 into ordinary cross-ratios. A reflection absorbs the sign in Fomin and Pylyavskyy's mixed cross-ratio at each vertex. We characterize the possible sets of unit factors. For N vertices in affine general position in dimension n and generic frames, the minimum number of factors retained with one common auxiliary hyperplane is max{N − n, gcd(N, 2)}. A second construction covers reduced cycles with coinciding endpoints.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25853848](https://doi.org/10.5281/zenodo.25853848)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25853847](https://doi.org/10.5281/zenodo.25853847)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [karpenkov-schulze-2026-ceva-cross-ratios](https://mathesis-omega-research.apps.chrono-ai.fun/papers/karpenkov-schulze-2026-ceva-cross-ratios?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Cross-ratios for the Ceva coefficient: an answer to Karpenkov and Schulze. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/karpenkov-schulze-2026-ceva-cross-ratios?version=1
+Haobo Ma, Wenlin Zhang (2026). Cross-ratios for the Ceva coefficient: an answer to Karpenkov and Schulze. Mathesis, version 1. https://doi.org/10.5281/zenodo.25853848
 
 ## Statement progress
 
